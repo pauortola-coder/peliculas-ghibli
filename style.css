@@ -1,0 +1,63 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: #f5f0e8;
+    color: #4a3728;
+}
+
+h1 {
+    margin: 1em 0;
+}
+
+#buscador-container {
+    margin: 0 auto 1.5em auto;
+    max-width: 500px;
+    padding: 0 1em;
+}
+
+#buscador {
+    width: 100%;
+    padding: 0.6em 1em;
+    font-size: 1em;
+    border: 2px solid #4a3728;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #4a3728;
+    outline: none;
+}
+
+#buscador:focus {
+    border-color: #a0522d;
+    box-shadow: 0 0 0 3px rgba(160, 82, 45, 0.2);
+}
+
+#sin-resultados {
+    grid-column: 1 / -1;
+    font-size: 1.1em;
+    color: #a0522d;
+    padding: 2em 0;
+}
+
+#peliculas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1em;
+    padding: 1em;
+}
+
+.card {
+    text-align: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.card-text {
+    font-size: 0.85em;
+    margin-bottom: 0.2em;
+}
